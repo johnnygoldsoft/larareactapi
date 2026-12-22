@@ -1,0 +1,23 @@
+# Secrets and local environment
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated builds
+**/vendor/
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+
+# Local databases and runtime data
+backend/database/*.sqlite
+backend/database/*.sqlite-*
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
